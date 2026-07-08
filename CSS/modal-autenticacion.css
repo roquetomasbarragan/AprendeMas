@@ -1,0 +1,131 @@
+/* =========================================
+   MODAL DE AUTENTICACIÓN (LOGIN/REGISTRO)
+   ========================================= */
+
+.modal-autenticacion {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-autenticacion.mostrar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-autenticacion-content {
+    background-color: #ffffff;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.3s ease-out;
+    position: relative;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-autenticacion-cerrar {
+    color: #a0aab5;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.modal-autenticacion-cerrar:hover {
+    color: #1B3A4B;
+}
+
+.modal-autenticacion-body {
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.modal-autenticacion-body h2 {
+    font-family: "Fraunces", "Georgia", serif;
+    color: #1B3A4B;
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.modal-autenticacion-body p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.modal-autenticacion-opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.boton-modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "Work Sans", "Segoe UI", sans-serif;
+}
+
+.boton-registrarse {
+    background-color: #F2A93B;
+    color: #ffffff;
+}
+
+.boton-registrarse:hover {
+    background-color: #e8a02f;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(242, 169, 59, 0.3);
+}
+
+.boton-iniciar-sesion {
+    background-color: #1B3A4B;
+    color: #ffffff;
+}
+
+.boton-iniciar-sesion:hover {
+    background-color: #152d39;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(27, 58, 75, 0.3);
+}
+
+.boton-modal .icono {
+    font-size: 18px;
+}

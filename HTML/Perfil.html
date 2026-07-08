@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende+ - Mi Perfil</title>
+    <link rel="stylesheet" href="../CSS/perfilEstilo.css">
+</head>
+
+<body class="fondo-gris"> <!-- Le ponemos un fondo gris clarito para que las tarjetas blancas resalten -->
+    <script>
+        // Llegar acá (después de loguearse o registrarse) implica sesión iniciada.
+        localStorage.setItem('sesionActiva', 'true');
+    </script>
+
+    <!-- Header modificado para el perfil -->
+    <header class="header-perfil">
+        <header class="cabecera">
+
+            <div class="logo">
+                <a href="../HTML/index-logueado.html">
+                    <h1> Aprende<span>+</span></h1>
+                </a>
+            </div>
+
+
+
+            <nav class="navegacion">
+                <ul>
+                    <li><a href="index-logueado.html">Inicio</a></li>
+                    <li><a href="curso-logueado.html">Cursos</a></li>
+                    <li><a href="Ayuda-logueada.html">Ayuda</a></li>
+                    <li>
+                        <a href="#" id="btn-logout-nav" class="boton-cerrar-sesion-nav">Cerrar Sesión</a>
+                    </li>
+
+                </ul>
+            </nav>
+        </header>
+
+        <main class="contenedor-perfil">
+
+            <!-- SECCIÓN 1: Foto y Nombre -->
+            <section class="cabecera-perfil">
+                <div class="contenedor-foto">
+                    <img src="../Imagenes/acceso.png" alt="Foto de perfil" class="foto-circular">
+                </div>
+                <h2 class="nombre-usuario">Juan Perez</h2>
+            </section>
+
+            <!-- SECCIÓN 2: Datos Personales y Verificación -->
+            <section class="tarjeta-datos">
+                <h3>Datos Personales</h3>
+                <form class="formulario-perfil">
+                    <div class="grupo-input">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" value="Juan" disabled>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="apellido">Apellido:</label>
+                        <input type="text" id="apellido" value="Perez" disabled>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" placeholder="+54 11 1234-5678">
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="email">Email:</label>
+                        <div class="input-con-verificacion">
+                            <input type="email" id="email" value="JPerez@gmail.com" disabled>
+                            <span class="badge-verificado">✓ Verificado</span>
+                        </div>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="tipo-doc">Tipo de Documento:</label>
+                        <select id="tipo-doc">
+                            <option value="dni">DNI</option>
+                            <option value="pasaporte">Pasaporte</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="num-doc">Número de Documento:</label>
+                        <input type="text" id="num-doc" placeholder="Ej: 12345678">
+                    </div>
+
+                    <!-- Zona de subida de archivos (Frente y Dorso) -->
+                    <div class="grupo-input archivo-doc ancho-completo">
+                        <label>Validación de Identidad:</label>
+                        <p class="texto-ayuda">Subí fotos de tu documento (frente y dorso) para verificar tu cuenta.</p>
+                        <input type="file" accept="image/*" multiple>
+                    </div>
+                </form>
+            </section>
+
+            <!-- SECCIÓN 3: Dirección -->
+            <section class="tarjeta-datos">
+                <h3>Dirección</h3>
+                <form class="formulario-perfil grid-direccion">
+                    <div class="grupo-input">
+                        <label for="pais">País:</label>
+                        <input type="text" id="pais" value="Argentina">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="provincia">Provincia:</label>
+                        <input type="text" id="provincia" value="Buenos Aires">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="localidad">Localidad:</label>
+                        <input type="text" id="localidad" placeholder="Localidad">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="cp">Cód. Postal:</label>
+                        <input type="text" id="cp" placeholder="C.P.">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="calle">Calle:</label>
+                        <input type="text" id="calle" placeholder="Nombre de la calle">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="numero">Número:</label>
+                        <input type="text" id="numero" placeholder="Ej: 123">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="piso">Piso (Opcional):</label>
+                        <input type="text" id="piso" placeholder="Ej: 3">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="depto">Depto (Opcional):</label>
+                        <input type="text" id="depto" placeholder="Ej: B">
+                    </div>
+                </form>
+            </section>
+
+            <!-- SECCIÓN 4: Mis Cursos -->
+            <section class="seccion-mis-cursos">
+                <div class="contenedor-caja">
+                    <h2 class="titulo-seccion">Mis Cursos</h2>
+
+                    <div id="contenedor-mis-cursos">
+                        <!-- Los cursos se inyectan acá -->
+                    </div>
+
+                    <!-- NUEVO BOTÓN PARA EXPLORAR -->
+                    <div class="contenedor-boton-explorar">
+                        <a href="curso-logueado.html" class="boton-explorar">Explorar más cursos</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="pie-pagina">
+            <div class="ayuda-whatsapp">
+                <p>¿Necesitás ayuda para anotarte?</p>
+                <!-- Agregamos el enlace wa.me y el target="_blank" -->
+                <a href="https://wa.me/5491100000000?text=Hola, necesito ayuda para anotarme en un curso"
+                    target="_blank" class="boton-whatsapp">
+                    <img src="../Imagenes/descarga-removebg-preview-whatsapp.png" alt="WhatsApp">
+                    Contactanos
+                </a>
+            </div>
+
+            <div class="enlaces-legales">
+                <a href="Ayuda-logueada.html">Preguntas Frecuentes</a>
+                <a href="terminosYcondiciones-logueado.html">Términos de uso</a>
+            </div>
+
+            <div class="redes-sociales">
+                <a href="#"><img src="../Imagenes/facebook.png" alt="Facebook"></a>
+                <a href="#"><img src="../Imagenes/instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="../Imagenes/logotipos.png" alt="X"></a>
+            </div>
+        </footer>
+
+        <script src="../JS/perfil-inscripcion.js"></script>
+
+</body>
+
+</html>

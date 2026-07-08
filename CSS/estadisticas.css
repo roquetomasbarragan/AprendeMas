@@ -1,0 +1,539 @@
+:root {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Work Sans", "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 100vh;
+    /* El degradado intermedio: luminoso pero con una profundidad sutil */
+    background: #FBF8F3;
+}
+
+/* Estilos de la cabecera */
+.cabecera{
+    background: linear-gradient(
+        to bottom,
+        #1B3A4B 0%,
+        #24465c 60%,
+        #35576d 80%,
+        #FBF8F3 100%
+    );
+}
+.cabecera {
+    background: #1B3A4B; /* Cambiamos el degradado por el color sólido oscuro */
+}
+
+.cabecera .bienvenida{
+    
+    color: white;
+}
+.cabecera .bienvenida h1{
+    color: white;
+}
+
+.cabecera .cabecera-nav-logo{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 15px 40px; /* Un poco más de margen lateral */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06); /* Sombra más suave y moderna */
+    top: 0;
+    font-family: var(--font-display);
+    border-bottom: 4px solid #F2A93B;
+    
+}
+
+
+
+
+/* Alineación del logo Aprende+ */
+.logo a {
+text-decoration: none;
+
+}
+
+.logo h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #f8f2f2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+
+/* Estilos para el menú de navegación */
+.navegacion ul {
+    display: flex;            /* Pone los elementos uno al lado del otro */
+    list-style: none;         /* Quita los puntitos negros de la lista */
+    gap: 20px;                /* Deja una separación de 20px entre cada opción */
+    align-items: center;      /* Centra los textos verticalmente */
+}
+
+/* Estilo general para los enlaces del menú */
+.navegacion a {
+    text-decoration: none;    /* Quita el subrayado azul clásico */
+    color: #f8f2f2;           /* Un color gris oscuro para que sea legible */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Cambio de color cuando pasás el mouse por encima (opcional pero recomendado) */
+.navegacion a:hover {
+    color: #F2A93B;
+}
+
+/* ==========================================
+   NUEVO BOTÓN DE PERFIL (ICONO)
+   ========================================== */
+
+/* Estilo del contenedor del icono */
+.navegacion .boton-perfil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0056b3, #00b4db);
+    color: white; /* Esto define el color del icono (stroke="currentColor") */
+    
+    /* Hacemos que sea un círculo perfecto */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    
+    /* Quitamos el padding viejo porque usamos ancho/alto fijo */
+    padding: 0;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Efecto al pasar el mouse */
+.navegacion .boton-perfil:hover {
+    background: linear-gradient(135deg, #004494, #0096b8);
+    transform: translateY(-2px); /* Un pequeño salto hacia arriba */
+    color: white; /* Mantenemos el color blanco del icono en hover */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Aseguramos que el icono quede bien centrado y con buen tamaño */
+.icono-perfil {
+    width: 20px;
+    height: 20px;
+}
+
+
+/* ==========================================
+   ESTILOS DEL BUSCADOR (LUPA E INPUT)
+   ========================================== */
+
+
+.search-box{
+   width: 100%;
+    max-width: 1200px;
+    margin: 30px auto 0;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.search-top{
+    display:flex;
+    gap:20px;
+}
+
+.search-top input{
+    flex:1;
+    padding:14px 16px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-size:16px;
+    outline:none;
+}
+
+.search-top button{
+    padding:0 30px;
+    background:#1f3a4d;
+    color:white;
+    border:none;
+    border-radius:4px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.categorias{
+    display:flex;
+    gap:10px;
+    margin-top:12px;
+    flex-wrap:wrap;
+}
+
+.categorias button{
+    padding:8px 18px;
+    border-radius:20px;
+    border:1px solid #d8c7ab;
+    background:white;
+    cursor:pointer;
+}
+
+.categorias .activo{
+    background:#1f3a4d;
+    color:white;
+    border:none;
+}
+
+.search-top{
+    display:flex;
+}
+
+.search-top input{
+    flex:1;
+}
+.principal{
+    flex: 1;
+}
+
+.principal .bienvenida  { 
+    background-color: #1B3A4B;
+}
+
+.principal .bienvenida .bienvenida-texto {
+    font-family: var(--font-body);
+    
+}
+
+.principal .bienvenida .bienvenida-texto h1{
+    color: white;
+}
+.principal .bienvenida .bienvenida-texto h4{
+    color: whitesmoke;
+}
+
+.principal .bienvenida .bienvenida-imagen{
+   width: 100%;
+   
+    
+}
+
+
+
+.stats-hero {
+    max-width: 700px;
+    margin: 40px auto 8px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.stats-eyebrow {
+    display: inline-block;
+    background: #E7EDE4;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.stats-hero h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.stats-sub {
+    color: #55524B;
+}
+
+/* KPIs */
+.kpi-grid {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid #e4dcc9;
+    border-radius: 10px;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.kpi-num {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 700;
+    color: #1B3A4B;
+}
+
+.kpi-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #6a6a6a;
+}
+
+.kpi-delta {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+.kpi-delta.positivo { color: #5C7A5E; }
+.kpi-delta.neutro { color: #9a9488; }
+
+/* Paneles generales */
+.panel-grafico {
+    max-width: 1100px;
+    margin: 0 auto 26px;
+    padding: 26px 24px;
+    background: #ffffff;
+    border: 1px solid #e4dcc9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.panel-header h3 {
+    font-size: 19px;
+    margin: 0;
+}
+
+.panel-nota {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #9a9488;
+}
+
+/* Barras comparativas horizontales */
+.barra-comparativa {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.barra-fila {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    align-items: center;
+    gap: 14px;
+}
+
+.barra-etiqueta {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1B3A4B;
+}
+
+.barra-track {
+    background: #F3EDE1;
+    border-radius: 20px;
+    height: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+.barra-fill {
+    height: 100%;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 12px;
+    min-width: 60px;
+}
+
+.barra-fill span {
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: var(--font-mono);
+}
+
+.color-oficios { background: #1B3A4B; }
+.color-emprendedurismo { background: #F2A93B; }
+.color-emprendedurismo span { color: #1B3A4B; }
+.color-digital { background: #5C7A5E; }
+.color-orientacion { background: #C0392B; }
+
+/* Panel doble: donut + ranking */
+.panel-doble {
+    max-width: 1100px;
+    margin: 0 auto 26px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.panel-doble .panel-grafico {
+    margin: 0;
+    max-width: none;
+    padding: 26px 24px;
+}
+
+.donut-wrap {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.donut-svg {
+    width: 170px;
+    height: 170px;
+}
+
+.donut-num {
+    font-family: var(--font-display);
+    font-size: 34px;
+    font-weight: 700;
+    fill: #1B3A4B;
+}
+
+.donut-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    fill: #9a9488;
+}
+
+.leyenda {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.leyenda li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #55524B;
+}
+
+.leyenda strong {
+    margin-left: auto;
+    color: #1B3A4B;
+}
+
+.punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Ranking barrios */
+.ranking-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.ranking-lista li {
+    display: grid;
+    grid-template-columns: 22px 90px 1fr 50px;
+    align-items: center;
+    gap: 10px;
+}
+
+.ranking-pos {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: #9a9488;
+    font-size: 13px;
+}
+
+.ranking-nombre {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1B3A4B;
+}
+
+.ranking-track {
+    background: #F3EDE1;
+    border-radius: 20px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.ranking-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #1B3A4B, #F2A93B);
+    border-radius: 20px;
+}
+
+.ranking-valor {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-align: right;
+    color: #55524B;
+}
+
+/* Línea de evolución */
+.linea-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.grid-line {
+    stroke: #EDE6D6;
+    stroke-width: 1;
+}
+
+.linea-meses {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 4px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #9a9488;
+    text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .panel-doble { grid-template-columns: 1fr; }
+    .barra-fila { grid-template-columns: 110px 1fr; }
+}
+
+@media (max-width: 600px) {
+    .kpi-grid { grid-template-columns: 1fr; }
+    .ranking-lista li { grid-template-columns: 18px 70px 1fr 40px; }
+}

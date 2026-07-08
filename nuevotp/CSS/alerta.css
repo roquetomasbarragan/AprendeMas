@@ -1,0 +1,152 @@
+
+:root {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Work Sans", "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+.cabecera-simple {
+    padding-bottom: 20px;
+}
+
+.alerta-wrap {
+    max-width: 900px;
+    margin: 40px auto 60px;
+    padding: 0 20px;
+}
+
+.alerta-card {
+    background: #ffffff;
+    border: 1px solid #e4dcc9;
+    border-top: 5px solid #C0392B;
+    border-radius: 10px;
+    padding: 40px 36px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,.06);
+}
+
+.alerta-icono {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #FBEAE7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 16px;
+}
+
+.alerta-eyebrow {
+    display: inline-block;
+    background: #FBEAE7;
+    color: #C0392B;
+    font-family: var(--font-mono);
+    font-size: 20px;
+    padding: 4px 20px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.alerta-card h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.alerta-texto {
+    max-width: 46ch;
+    margin: 0 auto 26px;
+    color: #55524B;
+}
+
+.alerta-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.alerta-acciones button,
+.alerta-acciones a {
+    width: auto;
+}
+
+.boton-secundario {
+    background: transparent;
+    color: #1B3A4B;
+    border: 2px solid #1B3A4B;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.boton-secundario:hover {
+    background: #1B3A4B;
+    color: white;
+}
+
+.alerta-nota {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #FBF8F3;
+    border: 1px dashed #e4dcc9;
+    border-radius: 6px;
+    padding: 12px 16px;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.alerta-nota p {
+    font-size: 13px;
+    color: #6a6a6a;
+    margin: 0;
+}
+
+.alternativas {
+    margin-top: 48px;
+}
+
+.alternativas h3 {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.grilla-alternativas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tarjeta-chica {
+    padding: 14px;
+}
+
+.tarjeta-chica .imagen-curso img {
+    height: 110px;
+}
+
+.tarjeta-chica h3 {
+    font-size: 16px;
+}
+
+@media (max-width: 900px) {
+    .grilla-alternativas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grilla-alternativas {
+        grid-template-columns: 1fr;
+    }
+    .alerta-card {
+        padding: 30px 20px;
+    }
+}

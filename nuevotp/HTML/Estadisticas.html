@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende+ | Estadísticas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/estilo-index.css">
+    <link rel="stylesheet" href="../CSS/estadisticas.css">
+</head>
+<body>
+
+    <header class="cabecera cabecera-simple">
+        <section class="cabecera-nav-logo">
+            <div class="logo">
+                <a href="../index.html">
+                    <h1> Aprende<span>+</span></h1>
+                </a>
+            </div>
+            <nav class="navegacion">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="Registro.html">Inscribite</a></li>
+                    <li><a href="Estadisticas.html" style="color:#F2A93B;">Estadisticas</a></li>
+                    <li><a href="inicio-sesion.2.html" class="boton-ingresar">Mi cuenta</a></li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+
+    <main class="principal">
+
+        <section class="stats-hero">
+            <span class="etiqueta-categoria stats-eyebrow">Panel comunitario</span>
+            <h2>El impacto de Aprende+ en números</h2>
+            <p class="stats-sub">Datos actualizados del ciclo actual, para que la comunidad vea el alcance real del programa.</p>
+        </section>
+
+        <!-- KPIs -->
+        <section class="kpi-grid">
+            <div class="kpi-card">
+                <span class="kpi-num">312</span>
+                <span class="kpi-label">Talleres activos</span>
+                <span class="kpi-delta positivo">▲ 18% vs. ciclo anterior</span>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-num">9.400+</span>
+                <span class="kpi-label">Vecinos inscriptos</span>
+                <span class="kpi-delta positivo">▲ 24% vs. ciclo anterior</span>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-num">48</span>
+                <span class="kpi-label">Barrios alcanzados</span>
+                <span class="kpi-delta neutro">＝ sin cambios</span>
+            </div>
+            <div class="kpi-card">
+                <span class="kpi-num">4.7 / 5</span>
+                <span class="kpi-label">Satisfacción promedio</span>
+                <span class="kpi-delta positivo">▲ 0.3 pts</span>
+            </div>
+        </section>
+
+        <!-- Barras comparativas por categoría -->
+        <section class="panel-grafico">
+            <div class="panel-header">
+                <h3>Inscriptos por categoría</h3>
+                <span class="panel-nota">Comparativo del ciclo actual</span>
+            </div>
+
+            <div class="barra-comparativa">
+                <div class="barra-fila">
+                    <span class="barra-etiqueta">Oficios</span>
+                    <div class="barra-track">
+                        <div class="barra-fill color-oficios" style="width:86%;"><span>3.820</span></div>
+                    </div>
+                </div>
+                <div class="barra-fila">
+                    <span class="barra-etiqueta">Emprendedurismo</span>
+                    <div class="barra-track">
+                        <div class="barra-fill color-emprendedurismo" style="width:64%;"><span>2.610</span></div>
+                    </div>
+                </div>
+                <div class="barra-fila">
+                    <span class="barra-etiqueta">Herramientas digitales</span>
+                    <div class="barra-track">
+                        <div class="barra-fill color-digital" style="width:58%;"><span>2.140</span></div>
+                    </div>
+                </div>
+                <div class="barra-fila">
+                    <span class="barra-etiqueta">Orientación laboral</span>
+                    <div class="barra-track">
+                        <div class="barra-fill color-orientacion" style="width:42%;"><span>1.230</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="panel-doble">
+
+            <!-- Donut: distribución de vacantes -->
+            <section class="panel-grafico panel-donut">
+                <div class="panel-header">
+                    <h3>Estado de vacantes</h3>
+                    <span class="panel-nota">Sobre 312 talleres activos</span>
+                </div>
+
+                <div class="donut-wrap">
+                    <svg viewBox="0 0 200 200" class="donut-svg" role="img" aria-label="Gráfico de dona: 52% disponible, 31% últimos cupos, 17% cupo lleno">
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#E7EDE4" stroke-width="30"
+                                stroke-dasharray="228.5 439.8" stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#F2A93B" stroke-width="30"
+                                stroke-dasharray="136.4 439.8" stroke-dashoffset="-228.5" transform="rotate(-90 100 100)"/>
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="#C0392B" stroke-width="30"
+                                stroke-dasharray="74.9 439.8" stroke-dashoffset="-364.9" transform="rotate(-90 100 100)"/>
+                        <text x="100" y="95" text-anchor="middle" class="donut-num">312</text>
+                        <text x="100" y="115" text-anchor="middle" class="donut-label">talleres</text>
+                    </svg>
+
+                    <ul class="leyenda">
+                        <li><span class="punto" style="background:#5C7A5E;"></span>Disponible <strong>52%</strong></li>
+                        <li><span class="punto" style="background:#F2A93B;"></span>Últimos cupos <strong>31%</strong></li>
+                        <li><span class="punto" style="background:#C0392B;"></span>Cupo lleno <strong>17%</strong></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Ranking de barrios -->
+            <section class="panel-grafico panel-ranking">
+                <div class="panel-header">
+                    <h3>Barrios con más demanda</h3>
+                    <span class="panel-nota">Top 5 del ciclo</span>
+                </div>
+
+                <ol class="ranking-lista">
+                    <li>
+                        <span class="ranking-pos">1</span>
+                        <span class="ranking-nombre">Flores</span>
+                        <div class="ranking-track"><div class="ranking-fill" style="width:100%;"></div></div>
+                        <span class="ranking-valor">1.180</span>
+                    </li>
+                    <li>
+                        <span class="ranking-pos">2</span>
+                        <span class="ranking-nombre">Barracas</span>
+                        <div class="ranking-track"><div class="ranking-fill" style="width:88%;"></div></div>
+                        <span class="ranking-valor">1.040</span>
+                    </li>
+                    <li>
+                        <span class="ranking-pos">3</span>
+                        <span class="ranking-nombre">Mataderos</span>
+                        <div class="ranking-track"><div class="ranking-fill" style="width:74%;"></div></div>
+                        <span class="ranking-valor">870</span>
+                    </li>
+                    <li>
+                        <span class="ranking-pos">4</span>
+                        <span class="ranking-nombre">Constitución</span>
+                        <div class="ranking-track"><div class="ranking-fill" style="width:61%;"></div></div>
+                        <span class="ranking-valor">720</span>
+                    </li>
+                    <li>
+                        <span class="ranking-pos">5</span>
+                        <span class="ranking-nombre">Once</span>
+                        <div class="ranking-track"><div class="ranking-fill" style="width:52%;"></div></div>
+                        <span class="ranking-valor">610</span>
+                    </li>
+                </ol>
+            </section>
+        </div>
+
+        <!-- Evolución mensual -->
+        <section class="panel-grafico">
+            <div class="panel-header">
+                <h3>Evolución de inscriptos</h3>
+                <span class="panel-nota">Últimos 6 meses</span>
+            </div>
+
+            <svg viewBox="0 0 640 220" class="linea-svg" role="img" aria-label="Gráfico de línea: inscriptos creciendo de febrero a julio">
+                <line x1="0" y1="20" x2="640" y2="20" class="grid-line"/>
+                <line x1="0" y1="70" x2="640" y2="70" class="grid-line"/>
+                <line x1="0" y1="120" x2="640" y2="120" class="grid-line"/>
+                <line x1="0" y1="170" x2="640" y2="170" class="grid-line"/>
+
+                <polygon points="20,150 130,130 240,115 350,95 460,60 570,30 570,190 20,190"
+                         fill="url(#gradArea)" opacity="0.9"/>
+                <polyline points="20,150 130,130 240,115 350,95 460,60 570,30"
+                          fill="none" stroke="#1B3A4B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <circle cx="20" cy="150" r="5" fill="#1B3A4B"/>
+                <circle cx="130" cy="130" r="5" fill="#1B3A4B"/>
+                <circle cx="240" cy="115" r="5" fill="#1B3A4B"/>
+                <circle cx="350" cy="95" r="5" fill="#1B3A4B"/>
+                <circle cx="460" cy="60" r="5" fill="#1B3A4B"/>
+                <circle cx="570" cy="30" r="6" fill="#F2A93B" stroke="#1B3A4B" stroke-width="2"/>
+
+                <defs>
+                    <linearGradient id="gradArea" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.35"/>
+                        <stop offset="100%" stop-color="#F2A93B" stop-opacity="0"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+            <div class="linea-meses">
+                <span>Feb</span><span>Mar</span><span>Abr</span><span>May</span><span>Jun</span><span>Jul</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="ayuda-whatsapp">
+            <p>¿Necesitás ayuda para anotarte?</p>
+            <a href="#" class="boton-whatsapp"><img src="../Imagenes/descarga-removebg-preview-whatsapp.png"
+                    alt="WhatsApp">Contactanos</a>
+        </div>
+
+        <div class="enlaces-legales">
+            <a href="#">Preguntas Frecuentes</a>
+            <a href="#">Términos de uso</a>
+        </div>
+
+        <div class="redes-sociales">
+            <a href="#"><img src="../Imagenes/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="../Imagenes/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="../Imagenes/logotipos.png" alt="X"></a>
+        </div>
+    </footer>
+
+</body>
+</html>

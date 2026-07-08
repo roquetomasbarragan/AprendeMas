@@ -1,0 +1,307 @@
+.stats-hero {
+    max-width: 700px;
+    margin: 40px auto 8px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.stats-eyebrow {
+    display: inline-block;
+    background: #E7EDE4;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.stats-hero h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.stats-sub {
+    color: #55524B;
+}
+
+/* KPIs */
+.kpi-grid {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid #e4dcc9;
+    border-radius: 10px;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.kpi-num {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 700;
+    color: #1B3A4B;
+}
+
+.kpi-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #6a6a6a;
+}
+
+.kpi-delta {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+.kpi-delta.positivo { color: #5C7A5E; }
+.kpi-delta.neutro { color: #9a9488; }
+
+/* Paneles generales */
+.panel-grafico {
+    max-width: 1100px;
+    margin: 0 auto 26px;
+    padding: 26px 24px;
+    background: #ffffff;
+    border: 1px solid #e4dcc9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.panel-header h3 {
+    font-size: 19px;
+    margin: 0;
+}
+
+.panel-nota {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #9a9488;
+}
+
+/* Barras comparativas horizontales */
+.barra-comparativa {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.barra-fila {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    align-items: center;
+    gap: 14px;
+}
+
+.barra-etiqueta {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1B3A4B;
+}
+
+.barra-track {
+    background: #F3EDE1;
+    border-radius: 20px;
+    height: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+.barra-fill {
+    height: 100%;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 12px;
+    min-width: 60px;
+}
+
+.barra-fill span {
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: var(--font-mono);
+}
+
+.color-oficios { background: #1B3A4B; }
+.color-emprendedurismo { background: #F2A93B; }
+.color-emprendedurismo span { color: #1B3A4B; }
+.color-digital { background: #5C7A5E; }
+.color-orientacion { background: #C0392B; }
+
+/* Panel doble: donut + ranking */
+.panel-doble {
+    max-width: 1100px;
+    margin: 0 auto 26px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.panel-doble .panel-grafico {
+    margin: 0;
+    max-width: none;
+    padding: 26px 24px;
+}
+
+.donut-wrap {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.donut-svg {
+    width: 170px;
+    height: 170px;
+}
+
+.donut-num {
+    font-family: var(--font-display);
+    font-size: 34px;
+    font-weight: 700;
+    fill: #1B3A4B;
+}
+
+.donut-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    fill: #9a9488;
+}
+
+.leyenda {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.leyenda li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #55524B;
+}
+
+.leyenda strong {
+    margin-left: auto;
+    color: #1B3A4B;
+}
+
+.punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Ranking barrios */
+.ranking-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.ranking-lista li {
+    display: grid;
+    grid-template-columns: 22px 90px 1fr 50px;
+    align-items: center;
+    gap: 10px;
+}
+
+.ranking-pos {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: #9a9488;
+    font-size: 13px;
+}
+
+.ranking-nombre {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1B3A4B;
+}
+
+.ranking-track {
+    background: #F3EDE1;
+    border-radius: 20px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.ranking-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #1B3A4B, #F2A93B);
+    border-radius: 20px;
+}
+
+.ranking-valor {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-align: right;
+    color: #55524B;
+}
+
+/* Línea de evolución */
+.linea-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.grid-line {
+    stroke: #EDE6D6;
+    stroke-width: 1;
+}
+
+.linea-meses {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 4px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #9a9488;
+    text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .panel-doble { grid-template-columns: 1fr; }
+    .barra-fila { grid-template-columns: 110px 1fr; }
+}
+
+@media (max-width: 600px) {
+    .kpi-grid { grid-template-columns: 1fr; }
+    .ranking-lista li { grid-template-columns: 18px 70px 1fr 40px; }
+}

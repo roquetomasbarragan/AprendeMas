@@ -1,0 +1,637 @@
+* {
+    margin: 0;
+    padding: 0;
+   
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.cabecera {
+    background-color: #1B3A4B;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px; /* Un poco más de margen lateral */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06); /* Sombra más suave y moderna */
+    position: sticky; /* Queda fija en la parte superior al hacer scroll */
+    top: 0;
+    z-index: 1000; /* Asegura que siempre quede por encima de las tarjetas */
+    border-bottom: 4px solid #F2A93B; /* Borde azul superior que le da mucha vida */
+}
+
+/* 1. Le sacamos el subrayado AL ENLACE directamente */
+a.logo, 
+a.logo-link {
+    text-decoration: none !important;
+}
+
+/* 2. Le damos el formato al texto que está adentro */
+a.logo h1, 
+a.logo-link h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #ffffff;
+    margin: 0; /* Evita que el h1 genere un margen invisible raro */
+}
+
+/* 3. El ícono o imagen que acompaña */
+.logo img, 
+.logo-link img {
+    height: 24px;
+    margin-left: 5px;
+}
+
+.logo a {
+text-decoration: none;
+
+}
+.logo h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #f8f2f2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ==========================================
+   ESTILOS DEL BUSCADOR (LUPA E INPUT)
+   ========================================== */
+
+.buscador {
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa; /* Fondo gris súper clarito */
+    border: 1px solid #e0e0e0;
+    border-radius: 8px; /* Bordes un poco más curvos */
+    overflow: hidden;
+    transition: all 0.3s ease; /* Para que el cambio de color sea suave */
+}
+
+.buscador:focus-within {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.15);
+    background-color: #ffffff;
+}
+
+.buscador input {
+    border: none;
+    background-color: transparent; /* Toma el fondo del contenedor */
+    padding: 10px 15px;
+    font-size: 15px;
+    width: 420px;
+    outline: none;
+}
+
+.buscador button {
+    background-color: transparent;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: transform 0.2s; /* Pequeño efecto al pasar el mouse */
+}
+
+.buscador button:hover {
+    transform: scale(1.1); /* La lupa crece apenitas */
+}
+
+/* Acá está la magia para que la lupa no sea gigante */
+.buscador button img {
+    width: 20px;               /* Ancho fijo para el ícono */
+    height: 20px;              /* Alto fijo para mantener la proporción */
+    opacity: 0.7;              /* Lo hace un poquito más gris para que no resalte tanto, opcional */
+}
+
+.buscador button:hover img {
+    opacity: 1;                /* Vuelve a su color normal al pasar el mouse */
+}
+
+/* Estilos para el menú de navegación */
+.navegacion ul {
+    display: flex;            /* Pone los elementos uno al lado del otro */
+    list-style: none;         /* Quita los puntitos negros de la lista */
+    gap: 20px;                /* Deja una separación de 20px entre cada opción */
+    align-items: center;      /* Centra los textos verticalmente */
+}
+
+/* Estilo general para los enlaces del menú */
+.navegacion a {
+    text-decoration: none;    /* Quita el subrayado azul clásico */
+    color: #f8f2f2;           /* Un color gris oscuro para que sea legible */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Cambio de color cuando pasás el mouse por encima (opcional pero recomendado) */
+.navegacion a:hover {
+    color: #F2A93B;
+}
+
+/* Estilo especial para el botón de ingresar */
+.navegacion .boton-ingresar {
+    background: linear-gradient(135deg, #0056b3, #00b4db);
+    color: white;
+    border: none;             /* Letras blancas */
+    padding: 8px 16px;         /* Espacio interno para que parezca un botón */
+    border-radius: 5px;        /* Bordes redondeados */
+    transition: background 0.3s;
+}
+
+/* Efecto al pasar el mouse por el botón */
+.navegacion .boton-ingresar:hover {
+    background-color: #0056b3; /* Un azul más oscuro */
+    color: #F2A93B;
+}
+
+/* MAIN */
+.contenedor-perfil {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 40px 60px;
+}
+
+.bienvenida-usuario {
+    margin-bottom: 25px;
+}
+.bienvenida-usuario h2 {
+    font-size: 26px;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.alerta-revision {
+    background: #fff8e1;
+    border-left: 5px solid #ffc107;
+    border-radius: 8px;
+    padding: 14px 18px;
+}
+.alerta-revision p {
+    font-size: 14px;
+    color: #6b4d00;
+    margin: 0;
+}
+
+/* TARJETAS */
+.tarjeta-perfil {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    margin-bottom: 25px;
+}
+.tarjeta-perfil h3 {
+    font-size: 18px;
+    color: #1a1a1a;
+    border-left: 4px solid #007bff;
+    padding-left: 12px;
+    margin-bottom: 18px;
+}
+
+.lista-datos {
+    list-style: none;
+}
+.lista-datos li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #444;
+}
+.lista-datos li:last-child { border-bottom: none; }
+.lista-datos strong { color: #1a1a1a; }
+
+.cursos-vacio {
+    text-align: center;
+    padding: 20px 0 10px;
+}
+.cursos-vacio p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.boton-azul {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #0056b3, #00b4db);
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.boton-azul:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+.boton-chico {
+    padding: 10px 24px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.pie-pagina {
+    background-color: #1a1e24;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 30px;
+    margin-top: 40px;
+    gap: 30px;
+    border-top: 4px solid #007bff;
+}
+.pie-pagina > div { flex: 1; min-width: 250px; }
+.ayuda-whatsapp { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.ayuda-whatsapp p { font-size: 15px; font-weight: bold; }
+.boton-whatsapp {
+    background-color: #25D366;
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 12px 5px 5px;
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+}
+.boton-whatsapp img { height: 35px; width: 35px; }
+.boton-whatsapp:hover { background-color: #1ebd58; }
+.enlaces-legales { display: flex; justify-content: center; gap: 20px; }
+.enlaces-legales a { color: #a0aab5; text-decoration: none; font-size: 14px; }
+.enlaces-legales a:hover { color: #fff; }
+.redes-sociales { display: flex; justify-content: flex-end; gap: 15px; }
+.redes-sociales img { height: 35px; width: 35px; transition: opacity 0.3s; }
+.redes-sociales img:hover { opacity: 0.7; }
+
+
+/* ==========================================
+   ESTILOS DEL MAIN - DATOS PERFIL
+   ========================================== */
+
+   /* === CONTENEDOR PRINCIPAL === */
+.contenedor-perfil {
+    max-width: 850px;
+    margin: 40px auto; 
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* === SECCIÓN CABECERA (FOTO Y NOMBRE) === */
+.cabecera-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-bottom: 40px;
+}
+
+.contenedor-foto {
+    width: 130px;
+    height: 130px;
+    margin-bottom: 15px;
+}
+
+.foto-circular {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 50%; /* Hace que la imagen sea un círculo perfecto */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra suave para que resalte */
+}
+
+.nombre-usuario {
+    font-size: 26px;
+    font-weight: bold;
+    color: #111;
+}
+
+/* === TARJETAS DE DATOS === */
+.tarjeta-datos {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06); 
+}
+
+.tarjeta-datos h3 {
+    margin-bottom: 25px;
+    color: #007bff; /* Azul similar al del header */
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* === FORMULARIOS AGRUPADOS (CSS GRID) === */
+.formulario-perfil {
+    display: grid;
+    /* Esto crea 2 columnas del mismo tamaño, poniendo los datos uno al lado del otro */
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px 40px; /* Separación vertical y horizontal entre los renglones */
+}
+
+/* Campos que deben ocupar todo el ancho (ej: subir fotos del doc) */
+.ancho-completo {
+    grid-column: 1 / -1; 
+}
+
+/* === ESTILO DE "RENGLÓN" PARA LOS INPUTS === */
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Empuja el input hacia abajo para que queden alineados */
+}
+
+.grupo-input label {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+/* Quitamos los bordes y dejamos solo el inferior */
+.grupo-input input[type="text"],
+.grupo-input input[type="tel"],
+.grupo-input input[type="email"],
+.grupo-input select {
+    width: 100%;
+    padding: 5px 0; /* Sin padding a los costados para que el texto nazca desde el borde */
+    border: none;
+    border-bottom: 2px solid #d1d1d1; /* Este es el renglón */
+    background-color: transparent;
+    border-radius: 0;
+    outline: none;
+    font-size: 15px;
+    color: #333;
+    transition: border-color 0.3s ease;
+}
+
+/* Efecto al hacer clic en el renglón */
+.grupo-input input:focus,
+.grupo-input select:focus {
+    border-bottom: 2px solid #007bff; 
+}
+
+/* === INPUT CON VERIFICACIÓN === */
+.input-con-verificacion {
+    display: flex;
+    align-items: flex-end; /* Alinea el renglón con la etiqueta */
+    gap: 15px;
+}
+
+.input-con-verificacion input {
+    flex-grow: 1; 
+}
+
+.badge-verificado {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #c8e6c9;
+    margin-bottom: 2px; /* Ajuste sutil para alinearlo visualmente al renglón */
+}
+
+/* === ZONA DE ARCHIVOS === */
+.texto-ayuda {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 12px;
+}
+
+.archivo-doc input[type="file"] {
+    width: 100%;
+    padding: 15px;
+    background-color: #fcfcfc;
+    border: 2px dashed #d1d1d1;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* === SECCIÓN CURSOS === */
+.lista-cursos {
+    list-style: none;
+}
+
+.lista-cursos li {
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #007bff;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.sin-cursos {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.btn-principal {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #0056b3;
+}
+
+/* === MEJORAS EN LA LISTA DE CURSOS === */
+.lista-cursos li {
+    display: flex;
+    justify-content: space-between; /* Manda el nombre a la izq y el estado a la der */
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #007bff;
+    border-radius: 4px;
+    font-size: 15px;
+    margin-bottom: 15px; /* Por si el día de mañana agrega más de un curso a la lista */
+}
+
+.nombre-curso {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Un "globito" para el estado del curso para que quede más moderno */
+.estado-curso {
+    background-color: #e3f2fd;
+    color: #007bff;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* === NUEVO BOTÓN SECUNDARIO === */
+.acciones-cursos {
+    margin-top: 20px;
+    text-align: right; /* Alineamos el botón a la derecha para que quede prolijo */
+}
+
+.btn-secundario {
+    display: inline-block;
+    padding: 6px 15px;
+    background-color: transparent;
+    color: #007bff;
+    text-decoration: none;
+    border: 2px solid #007bff; /* Botón con solo el contorno */
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el mouse: se rellena de color */
+.btn-secundario:hover {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+/* (Solo para asegurarnos de que el Estado B de "sin cursos" se vea bien alineado) */
+.sin-cursos p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+
+/* El título igual que DIRECCIÓN */
+.titulo-seccion {
+    color: #007bff; /* El azul que usás en "DIRECCIÓN" */
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* El contenedor blanco con sombra, igual que el de arriba */
+.contenedor-caja {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+/* El estilo de cada curso dentro de la caja */
+.tarjeta-mis-cursos {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.tarjeta-mis-cursos:last-child {
+    border-bottom: none;
+}
+
+.tarjeta-mis-cursos h3 {
+    color: #1B3A4B;
+    border-bottom: 2px solid #F2A93B;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+/* Aseguramos que el título azul quede dentro del contenedor con el estilo correcto */
+.titulo-seccion {
+    color: #007bff; /* El azul que usás en "DIRECCIÓN" */
+    font-size: 20px;
+    margin-bottom: 20px; /* Separación respecto a los cursos */
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* El contenedor que ya tenías */
+.contenedor-caja {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.contenedor-boton-explorar {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eee; /* Una línea sutil para separarlo de los cursos */
+    text-align: right; /* Alineado a la derecha, queda más profesional */
+}
+
+.boton-explorar {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1B3A4B; /* Azul de tu cabecera */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.boton-explorar:hover {
+    background-color: #F2A93B; /* Amarillo para resaltar al pasar el mouse */
+    color: #1B3A4B;
+    transform: translateY(-2px);
+}
+
+/* Aseguramos que la tarjeta sea un contenedor flexible */
+.tarjeta-mis-cursos {
+    display: flex;
+    flex-direction: column; /* Apila el título, datos y botón */
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    position: relative; /* Para mayor control si lo necesitas */
+}
+
+/* Alineamos solo el botón a la derecha */
+.boton-cancelar {
+    align-self: flex-end; /* Esta es la clave: empuja el botón a la derecha */
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 10px; /* Un poco de aire arriba */
+    transition: background 0.3s;
+}
+
+.boton-cancelar:hover {
+    background-color: #cc0000;
+}
+
+.boton-cerrar-sesion-nav {
+   
+    color: #d9534f !important; /* Un rojo suave pero visible */
+   
+    padding: 8px 15px !important;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.boton-cerrar-sesion-nav:hover {
+    background-color: #d9534f;
+    color: white !important;
+}
+

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende+ - Registro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/estilo-index.css">
+    <link rel="stylesheet" href="../CSS/formularios.css">
+</head>
+
+<body>
+
+    <header class="cabecera">
+
+        <section class="cabecera-nav-logo">
+            <div class="logo">
+                <a href="../index.html">
+                    <h1> Aprende<span>+</span></h1>
+                </a>
+            </div>
+
+            <nav class="navegacion">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="Ayuda.html">Ayuda</a></li>
+                    <li><a href="inicio-sesion.2.html" class="boton-ingresar">Ingresar</a></li>
+                </ul>
+            </nav>
+        </section>
+
+    </header>
+
+    <div class="formulario" id="registro">
+
+    <div class="curso-banner" id="cursoBanner" style="display:none;">
+        <span class="curso-banner-icono">🎓</span>
+        <p>Te estás anotando a: <strong id="cursoNombre"></strong></p>
+    </div>
+
+    <h2>Crear <strong>Cuenta</strong></h2>
+    <p class="subtitulo">Completá tus datos para validar tu identidad</p>
+
+    <form action="../HTML/Perfil.html">
+
+        <!-- Datos Personales -->
+        <div class="form-grupo-doble">
+            <div class="form-grupo">
+                <label for="nombre">Nombre/s</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+            </div>
+            <div class="form-grupo">
+                <label for="apellido">Apellido/s</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu apellido" required>
+            </div>
+        </div>
+
+        <div class="form-grupo">
+            <label for="fecha-nac">Fecha de Nacimiento</label>
+            <input type="date" id="fecha-nac" name="fecha-nac" required>
+        </div>
+
+        <div class="form-grupo">
+            <label for="sexo">Sexo</label>
+            <select id="sexo" name="sexo" required>
+                <option value="" disabled selected>Seleccioná tu sexo</option>
+                <option value="femenino">Femenino</option>
+                <option value="masculino">Masculino</option>
+                <option value="otro">Otro / Prefiero no decirlo</option>
+            </select>
+        </div>
+
+        <!-- Datos de Contacto -->
+        <div class="form-grupo">
+            <label for="telefono">Teléfono / WhatsApp</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ej: 11 1234-5678" required>
+        </div>
+
+        <div class="form-grupo">
+            <label for="email-reg">Correo Electrónico</label>
+            <input type="email" id="email-reg" name="email-reg" placeholder="Ingresa tu correo" required>
+        </div>
+
+        <div class="form-grupo">
+            <label for="password">Crear Contraseña</label>
+            <div class="input-con-icono">
+                <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres" minlength="8" required>
+                <button type="button" id="mostrar" class="ojo-mostrar">👁</button>
+            </div>
+        </div>
+
+      <!-- Repetir Password con el ojito -->
+        <div class="form-grupo">
+            <label for="password-confirm">Repetir Contraseña</label>
+            <div class="input-con-icono">
+                <input type="password" id="password-confirm" name="password-confirm" placeholder="Repetí tu contraseña" minlength="8" required>
+                <!-- Le ponemos IDs nuevos para que no choquen con el primero -->
+                <button type="button" id="mostrar-confirm" class="ojo-mostrar">👁</button>
+            </div>
+        </div>
+
+        <div class="mensaje-verificacion">
+            <p>ℹ️ Te enviaremos un enlace a tu casilla de correo para validar y activar tu cuenta.</p>
+        </div>
+
+        <div>
+            <button type="submit" class="boton-azul pill">Registrarme y Validar</button>
+        </div>
+
+        <p class="registrarse">¿Ya tenés cuenta? <a href="inicio-sesion.2.html">Iniciá sesión</a></p>
+
+    </form>
+</div>
+
+<script src="../JS/ojo.js"></script>
+<script>
+    const parametros = new URLSearchParams(window.location.search);
+    const curso = parametros.get('curso');
+    if (curso) {
+        document.getElementById('cursoNombre').textContent = decodeURIComponent(curso);
+        document.getElementById('cursoBanner').style.display = 'flex';
+    }
+</script>
+
+</body>
+</html>
+

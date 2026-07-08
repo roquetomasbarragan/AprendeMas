@@ -1,0 +1,597 @@
+:root {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Work Sans", "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 100vh;
+    /* El degradado intermedio: luminoso pero con una profundidad sutil */
+    background: #FBF8F3;
+}
+
+/* Estilos de la cabecera */
+.cabecera{
+    background: linear-gradient(
+        to bottom,
+        #1B3A4B 0%,
+        #24465c 60%,
+        #35576d 80%,
+        #FBF8F3 100%
+    );
+}
+
+.cabecera .bienvenida{
+    
+    color: white;
+}
+.cabecera .bienvenida h1{
+    color: white;
+}
+
+.cabecera .cabecera-nav-logo{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 15px 40px; /* Un poco más de margen lateral */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06); /* Sombra más suave y moderna */
+    top: 0;
+    font-family: var(--font-display);
+    border-bottom: 4px solid #F2A93B;
+    
+}
+
+
+
+
+/* Alineación del logo Aprende+ */
+.logo a {
+text-decoration: none;
+
+}
+
+.logo h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #f8f2f2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+
+/* Estilos para el menú de navegación */
+.navegacion ul {
+    display: flex;            /* Pone los elementos uno al lado del otro */
+    list-style: none;         /* Quita los puntitos negros de la lista */
+    gap: 20px;                /* Deja una separación de 20px entre cada opción */
+    align-items: center;      /* Centra los textos verticalmente */
+}
+
+/* Estilo general para los enlaces del menú */
+.navegacion a {
+    text-decoration: none;    /* Quita el subrayado azul clásico */
+    color: #f8f2f2;           /* Un color gris oscuro para que sea legible */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Cambio de color cuando pasás el mouse por encima (opcional pero recomendado) */
+.navegacion a:hover {
+    color: #F2A93B;
+}
+
+/* Estilo especial para el botón de ingresar */
+.navegacion .boton-ingresar {
+    background: linear-gradient(135deg, #0056b3, #00b4db);
+    color: white;
+    border: none;             /* Letras blancas */
+    padding: 8px 16px;         /* Espacio interno para que parezca un botón */
+    border-radius: 5px;        /* Bordes redondeados */
+    transition: background 0.3s;
+}
+
+/* Efecto al pasar el mouse por el botón */
+.navegacion .boton-ingresar:hover {
+    background-color: #0056b3; /* Un azul más oscuro */
+    color: #F2A93B;
+}
+
+
+/* ==========================================
+   ESTILOS DEL BUSCADOR (LUPA E INPUT)
+   ========================================== */
+
+
+.search-box{
+   width: 100%;
+    max-width: 1200px;
+    margin: 30px auto 0;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.search-top{
+    display:flex;
+    gap:20px;
+}
+
+.search-top input{
+    flex:1;
+    padding:14px 16px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-size:16px;
+    outline:none;
+}
+
+.search-top button{
+    padding:0 30px;
+    background:#1f3a4d;
+    color:white;
+    border:none;
+    border-radius:4px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.categorias{
+    display:flex;
+    gap:10px;
+    margin-top:12px;
+    flex-wrap:wrap;
+}
+
+.categorias button{
+    padding:8px 18px;
+    border-radius:20px;
+    border:1px solid #d8c7ab;
+    background:white;
+    cursor:pointer;
+}
+
+.categorias .activo{
+    background:#1f3a4d;
+    color:white;
+    border:none;
+}
+
+.search-top{
+    display:flex;
+}
+
+.search-top input{
+    flex:1;
+}
+.principal{
+    flex: 1;
+}
+
+.principal .bienvenida  { 
+    background-color: #1B3A4B;
+}
+
+.principal .bienvenida .bienvenida-texto {
+    font-family: var(--font-body);
+    
+}
+
+.principal .bienvenida .bienvenida-texto h1{
+    color: white;
+}
+.principal .bienvenida .bienvenida-texto h4{
+    color: whitesmoke;
+}
+
+.principal .bienvenida .bienvenida-imagen{
+   width: 100%;
+   
+    
+}
+
+
+/* ==========================================
+   ESTILOS DEL CONTENIDO PRINCIPAL (MAIN)
+   ========================================== */
+
+.principal {
+    padding: 20px 30px;
+}
+
+/* 1. SECCIÓN BIENVENIDA */
+.bienvenida{
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+      gap: 60px;
+}
+
+.bienvenida-texto h1{
+    max-width: 520px;
+    line-height: 1.15;
+    font-size: 56px;
+}
+
+
+
+.bienvenida-texto h4{
+    max-width: 500px;
+}
+
+
+
+.boton-principal {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 15px;
+     margin-top: 25px;
+    margin-left: 0;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+   
+}
+
+
+
+.bienvenida-imagen {
+    position: relative;
+}
+
+
+.bienvenida-imagen::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to right,
+        #1B3A4B 0%,
+        transparent 25%
+    );
+
+   
+}
+
+
+
+
+/* 2. SECCIÓN CÓMO FUNCIONA */
+.como-funciona {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.como-funciona h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.pasos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.paso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 200px;
+}
+
+.paso img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+/* 3. SECCIÓN CURSOS (GRILLA) */
+.cursos-destacados {
+    margin-bottom: 40px;
+}
+
+.cursos-destacados h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Acá usamos Grid para acomodar los 12 cursos de forma automática */
+.grilla-cursos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px; /* Espacio entre cada tarjeta */
+}
+
+/* Acá usamos Grid para acomodar los 12 cursos de forma automática */
+
+.grilla-cursos {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px; /* Espacio entre cada tarjeta */
+
+} 
+
+
+/* Estilo individual de cada tarjeta de curso */
+.tarjeta-curso {
+    background-color: #ffffff;
+    border: 1px solid #e4dcc9;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.tarjeta-curso:hover {
+    box-shadow: 0 10px 24px rgba(27,58,75,0.14);
+    transform: translateY(-3px);
+}
+
+.tarjeta-curso .imagen-curso {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.tarjeta-curso img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; /* Hace que la imagen llene el espacio sin deformarse */
+    border-radius: 5px;
+    margin-bottom: 0;
+}
+
+/* Sello tipo "ficha perforada" con el estado de vacantes */
+.sello-cupo {
+    position: absolute;
+    top: 10px;
+    right: -1px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 5px 12px 5px 16px;
+    border-radius: 20px 0 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.sello-cupo::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+.sello-cupo.disponible { background: #E7EDE4; color: #5C7A5E; }
+.sello-cupo.pocas      { background: #FDF1DE; color: #D48F22; }
+.sello-cupo.lleno      { background: #FBEAE7; color: #C0392B; }
+
+.etiqueta-categoria {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #5C7A5E;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.tarjeta-curso h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.descripcion-curso {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 12px;
+    flex-grow: 1; /* Empuja los detalles y el botón hacia abajo para que todas las tarjetas midan lo mismo */
+}
+
+/* Zona y horario, arriba de los detalles de duración/cupos */
+.meta-curso {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: #6a6a6a;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #e4dcc9;
+}
+.meta-curso span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.detalles-curso {
+    list-style: none;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.boton-anotarse {
+    background:linear-gradient(135deg, #0056b3, #00b4db);
+    color: white;
+    font-size: 20px;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.boton-anotarse:hover {
+    background: #F2A93B;
+    color: black;
+}
+
+/* ==========================================
+   ESTILOS DEL PIE DE PÁGINA (FOOTER)
+   ========================================== */
+
+.pie-pagina {
+    background-color: #1a1e24; 
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between; /* Distribuye los tres bloques de extremo a extremo */
+    align-items: center;
+    flex-wrap: wrap;           
+    padding: 50px 30px;
+    margin-top: 60px;          
+    gap: 30px;
+    border-top: 4px solid #F2A93B;
+}
+
+.pie-pagina > div {
+    flex: 1;
+    min-width: 250px; /* Evita que se rompa la estructura en pantallas medianas */
+}
+
+/* 1. Sección de Ayuda y WhatsApp */
+.ayuda-whatsapp {
+    display: flex;
+    flex-direction: column;    
+    align-items: flex-start; /* Alinea el contenido a la izquierda en pantallas grandes */
+    gap: 8px;
+}
+
+.ayuda-whatsapp p {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.boton-whatsapp {
+    background-color: #25D366; 
+    color: #ffffff;
+    text-decoration: none;
+    padding: 5px;
+    padding-right: 12px;
+    border-radius: 5px;
+    display: inline-flex;      
+    align-items: center;
+    gap: 8px;                  
+    font-weight: bold;
+    width: fit-content; 
+    margin-left: 47px;     
+    transition: background 0.3s;
+}
+
+.boton-whatsapp:hover {
+    background-color: #1ebd58; /* Un verde un poquito más oscuro al pasar el mouse */
+}
+
+.boton-whatsapp img {
+    height: 35px;              /* Tamaño controlado para el ícono */
+    width: 35px;
+}
+
+/* 2. Enlaces Legales */
+.enlaces-legales {
+    display: flex;
+    justify-content: center; /* ¡ESTO centra los enlaces exactamente en el medio de la pantalla! */
+    gap: 20px;
+}
+
+.enlaces-legales a {
+    color: #a0aab5; /* Gris con un toque azulado */
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s, transform 0.3s;
+    display: inline-block;
+}
+
+.enlaces-legales a:hover {
+    color: #ffffff;
+    transform: translateY(-2px); /* Se levantan un poquito al pasar el mouse */
+}
+
+/* 3. Redes Sociales */
+.redes-sociales {
+    display: flex;
+    justify-content: flex-end; /* Alinea los íconos a la derecha en pantallas grandes */
+    gap: 15px;
+}
+
+.redes-sociales img {
+    height: 35px;              /* Tamaño prolijo para los íconos de las redes */
+    width: 35px;
+    transition: opacity 0.3s;
+}
+
+.redes-sociales img[alt="X"] {
+    width: 38px;  /* Subís el tamaño un poco más de los 35px generales */
+    height: 38px;
+    
+}
+.redes-sociales img:hover {
+    opacity: 0.7;              /* Hace un pequeño efecto de transparencia al pasar el mouse */
+}
+
+
+@media (max-width: 600px) {
+    .cabecera {
+        flex-direction: column;   /* Apila Logo, Buscador y Menú en vertical */
+        gap: 15px;                /* Les da aire entre sí para que no se peguen */
+        padding: 15px 20px;       /* Achica los márgenes internos */
+        text-align: center;
+    }
+
+    .buscador {
+        width: 100%;              /* El buscador pasa a ocupar todo el ancho en el celular */
+        max-width: none;
+    }
+
+    .navegacion ul {
+        flex-wrap: wrap;          /* Si los botones de menú no entran, bajan solitos */
+        justify-content: center;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .grilla-cursos {
+        /* En tablets, pasa a 2 por fila */
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .grilla-cursos {
+        /* En celulares, 1 sola tarjeta por fila ocupando todo el ancho */
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    }
+}

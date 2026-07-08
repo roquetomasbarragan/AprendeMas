@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende+ | Cursos</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/estilo-ayuda.css">
+</head>
+
+<body>
+
+    <header class="cabecera">
+
+        <section class="cabecera-nav-logo">
+            <div class="logo">
+                <a href="../index.html">
+                    <h1> Aprende<span>+</span></h1>
+                </a>
+            </div>
+
+            <nav class="navegacion">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="Registro.html">Inscribite</a></li>
+                    <li><a href="Estadisticas.html">Estadisticas</a></li>
+                    <li><a href="Estadisticas.html">Ayuda</a></li>
+                    <li><a href="inicio-sesion.2.html" class="boton-ingresar">Mi cuenta</a></li>
+
+                </ul>
+            </nav>
+        </section>
+
+    </header>
+
+    <main class="principal">
+
+
+        <section class="ayuda-faq ayuda-faq-pagina">
+            <h2>Ayuda y Preguntas Frecuentes</h2>
+            <p class="subtitulo-ayuda">Encontrá respuestas rápidas sobre cómo funciona Aprende+. Si no encontrás lo que buscás, escribinos por WhatsApp desde el botón del pie de página.</p>
+
+            <details class="faq-item">
+                <summary>¿Tiene algún costo anotarme a un curso?</summary>
+                <p>No, todos los cursos y talleres publicados en Aprende+ son 100% gratuitos.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Necesito ir presencialmente a inscribirme?</summary>
+                <p>No, la preinscripción se hace completa desde el sitio. Solo tenés que elegir el curso y completar tus datos.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Cómo sé si quedé inscripto/a?</summary>
+                <p>Te va a llegar una confirmación y podés revisar el estado de tu inscripción en tu perfil, dentro de "Mis Cursos".</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Puedo anotarme a más de un curso a la vez?</summary>
+                <p>Sí, podés inscribirte en todos los cursos que quieras siempre que haya cupos disponibles.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Qué documentación necesito para anotarme?</summary>
+                <p>Alcanza con tu DNI. En algunos talleres específicos puede pedirse alguna certificación adicional, que vas a ver detallada en la ficha del curso.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Qué pasa si no puedo asistir a una clase?</summary>
+                <p>No hay problema, no perdés la vacante. Te recomendamos avisar en la sede para que puedan organizar mejor los cupos disponibles.</p>
+            </details>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="ayuda-whatsapp">
+    <p>¿Necesitás ayuda para anotarte?</p>
+    <!-- Agregamos el enlace wa.me y el target="_blank" -->
+    <a href="https://wa.me/5491100000000?text=Hola, necesito ayuda para anotarme en un curso" 
+       target="_blank" 
+       class="boton-whatsapp">
+       <img src="../Imagenes/descarga-removebg-preview-whatsapp.png" alt="WhatsApp">
+       Contactanos
+    </a>
+</div>
+
+        <div class="enlaces-legales">
+            <a href="Ayuda.html">Preguntas Frecuentes</a>
+            <a href="terminosYcondiciones.html">Términos de uso</a>
+        </div>
+
+        <div class="redes-sociales">
+            <a href="#"><img src="../Imagenes/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="../Imagenes/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="../Imagenes/logotipos.png" alt="X"></a>
+        </div>
+    </footer>
+
+    <script src="../JS/app-datos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const logueado = typeof estaLogueado === 'function' && estaLogueado();
+
+            document.getElementById('nav-invitado').style.display = logueado ? 'none' : '';
+            document.getElementById('lado-derecho-logueado').style.display = logueado ? 'flex' : 'none';
+
+            const linkCerrarSesion = document.getElementById('link-cerrar-sesion');
+            if (linkCerrarSesion) {
+                linkCerrarSesion.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    cerrarSesion();
+                    window.location.href = '../index.html';
+                });
+            }
+
+            if (typeof activarBuscadorGlobal === 'function') {
+                activarBuscadorGlobal('.cabecera .buscador input', '.cabecera .buscador button');
+            }
+        });
+    </script>
+</body>
+
+</html>

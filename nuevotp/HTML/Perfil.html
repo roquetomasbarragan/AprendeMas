@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende+ - Mi Perfil</title>
+    <link rel="stylesheet" href="../CSS/perfilEstilo.css">
+</head>
+<body class="fondo-gris"> <!-- Le ponemos un fondo gris clarito para que las tarjetas blancas resalten -->
+
+    <!-- Header modificado para el perfil -->
+    <header class="header-perfil">
+        <a href="../HTML/index-logueado.html" class="logo-link">
+            <h1>Aprende+</h1>
+        </a>
+
+         <div class="buscador">
+            <input type="text" placeholder="¿Qué querés aprender hoy?">
+            <button><img src="../Imagenes/lupa.png" alt="Buscar"></button>
+        </div>
+        
+        <!-- Reemplazamos el botón de cerrar sesión por el ícono -->
+        <a href="" class="contenedor-icono-perfil">
+            <img src="../Imagenes/acceso.png" alt="Mi Perfil" class="icono-perfil">
+        </a>
+    </header>
+
+    <main class="contenedor-perfil">
+        
+        <!-- SECCIÓN 1: Bienvenida y Estado de validación -->
+        <section class="bienvenida-usuario">
+            <h2>¡Hola, Juan! 👋</h2>
+            
+            <!-- Cartelito de aviso sobre los documentos -->
+            <div class="alerta-revision">
+                <p>⏳ <strong>Estado de tu cuenta:</strong> Documentación en revisión. En breve validaremos tu identidad para que puedas inscribirte a los cursos.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: Mis Datos -->
+        <section class="tarjeta-perfil">
+            <h3>Mis Datos Personales</h3>
+            <ul class="lista-datos">
+                <li><strong>Email:</strong> juanperez@email.com</li>
+                <li><strong>Teléfono:</strong> +54 11 1234-5678</li>
+                <li><strong>Documentación:</strong> Archivos subidos exitosamente ✔️</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN 3: Mis Cursos -->
+        <section class="tarjeta-perfil">
+            <h3>Mis Cursos</h3>
+            
+            <!-- Esto se muestra cuando el usuario es nuevo y no tiene cursos -->
+            <div class="cursos-vacio">
+                <p>Aún no estás inscripto en ningún curso.</p>
+                <a href="../HTML/index-logueado.html" class="boton-azul boton-chico">Explorar Cursos</a>
+            </div>
+
+            <!-- Cuando tenga cursos, acá iría una versión en miniatura de las tarjetas que ya hiciste en el index -->
+            
+        </section>
+
+    </main>
+
+     <footer class="pie-pagina">
+        <div class="ayuda-whatsapp">
+            <p>¿Necesitás ayuda para anotarte?</p>
+            <a href="#" class="boton-whatsapp"><img src="../Imagenes/descarga-removebg-preview-whatsapp.png"
+                    alt="WhatsApp"> Escribinos</a>
+        </div>
+
+        <div class="enlaces-legales">
+            <a href="#">Preguntas Frecuentes</a>
+            <a href="#">Términos de uso</a>
+        </div>
+
+        <div class="redes-sociales">
+            <a href="#"><img src="../Imagenes/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="../Imagenes/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="../Imagenes/logotipos.png" alt="X"></a>
+        </div>
+    </footer>
+
+</body>
+</html>

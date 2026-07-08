@@ -1,0 +1,408 @@
+/* ==========================================
+   FORMULARIO FLOTANTE (Adaptado a tu HTML)
+   ========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+   
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.cabecera {
+    background-color: #1B3A4B;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px; /* Un poco más de margen lateral */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06); /* Sombra más suave y moderna */
+    position: sticky; /* Queda fija en la parte superior al hacer scroll */
+    top: 0;
+    z-index: 1000; /* Asegura que siempre quede por encima de las tarjetas */
+    border-bottom: 4px solid #F2A93B; /* Borde azul superior que le da mucha vida */
+}
+
+/* 1. Le sacamos el subrayado AL ENLACE directamente */
+a.logo, 
+a.logo-link {
+    text-decoration: none !important;
+}
+
+/* 2. Le damos el formato al texto que está adentro */
+a.logo h1, 
+a.logo-link h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #1a1a1a;
+    margin: 0; /* Evita que el h1 genere un margen invisible raro */
+}
+
+/* 3. El ícono o imagen que acompaña */
+.logo img, 
+.logo-link img {
+    height: 24px;
+    margin-left: 5px;
+}
+
+/* Estilos para el menú de navegación */
+.navegacion ul {
+    display: flex;            /* Pone los elementos uno al lado del otro */
+    list-style: none;         /* Quita los puntitos negros de la lista */
+    gap: 20px;                /* Deja una separación de 20px entre cada opción */
+    align-items: center;      /* Centra los textos verticalmente */
+}
+
+/* Estilo general para los enlaces del menú */
+.navegacion a {
+    text-decoration: none;    /* Quita el subrayado azul clásico */
+    color: #4a4a4a;           /* Un color gris oscuro para que sea legible */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Cambio de color cuando pasás el mouse por encima (opcional pero recomendado) */
+.navegacion a:hover {
+    color: #000000;
+}
+
+/* Estilo especial para el botón de ingresar */
+.navegacion .boton-ingresar {
+    background-color: #007bff; /* Color azul (podés cambiarlo después) */
+    color: white;              /* Letras blancas */
+    padding: 8px 16px;         /* Espacio interno para que parezca un botón */
+    border-radius: 5px;        /* Bordes redondeados */
+    transition: background 0.3s;
+}
+
+/* Efecto al pasar el mouse por el botón */
+.navegacion .boton-ingresar:hover {
+    background-color: #0056b3; /* Un azul más oscuro */
+    color: white;
+}
+
+
+.logo a {
+text-decoration: none;
+
+}
+.logo h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #f8f2f2;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* ==========================================
+   ESTILOS DEL BUSCADOR (LUPA E INPUT)
+   ========================================== */
+
+.buscador {
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa; /* Fondo gris súper clarito */
+    border: 1px solid #e0e0e0;
+    border-radius: 8px; /* Bordes un poco más curvos */
+    overflow: hidden;
+    transition: all 0.3s ease; /* Para que el cambio de color sea suave */
+}
+
+.buscador:focus-within {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.15);
+    background-color: #ffffff;
+}
+
+.buscador input {
+    border: none;
+    background-color: transparent; /* Toma el fondo del contenedor */
+    padding: 10px 15px;
+    font-size: 15px;
+    width: 420px;
+    outline: none;
+}
+
+.buscador button {
+    background-color: transparent;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: transform 0.2s; /* Pequeño efecto al pasar el mouse */
+}
+
+.buscador button:hover {
+    transform: scale(1.1); /* La lupa crece apenitas */
+}
+
+/* Acá está la magia para que la lupa no sea gigante */
+.buscador button img {
+    width: 20px;               /* Ancho fijo para el ícono */
+    height: 20px;              /* Alto fijo para mantener la proporción */
+    opacity: 0.7;              /* Lo hace un poquito más gris para que no resalte tanto, opcional */
+}
+
+.buscador button:hover img {
+    opacity: 1;                /* Vuelve a su color normal al pasar el mouse */
+}
+.navegacion ul {
+    display: flex;            /* Pone los elementos uno al lado del otro */
+    list-style: none;         /* Quita los puntitos negros de la lista */
+    gap: 20px;                /* Deja una separación de 20px entre cada opción */
+    align-items: center;      /* Centra los textos verticalmente */
+}
+
+/* Estilo general para los enlaces del menú */
+.navegacion a {
+    text-decoration: none;    /* Quita el subrayado azul clásico */
+    color: #f8f2f2;           /* Un color gris oscuro para que sea legible */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Cambio de color cuando pasás el mouse por encima (opcional pero recomendado) */
+.navegacion a:hover {
+    color: #F2A93B;
+}
+
+/* Estilo especial para el botón de ingresar */
+.navegacion .boton-ingresar {
+    background: linear-gradient(135deg, #0056b3, #00b4db);
+    color: white;
+    border: none;             /* Letras blancas */
+    padding: 8px 16px;         /* Espacio interno para que parezca un botón */
+    border-radius: 5px;        /* Bordes redondeados */
+    transition: background 0.3s;
+}
+
+/* Efecto al pasar el mouse por el botón */
+.navegacion .boton-ingresar:hover {
+    background-color: #0056b3; /* Un azul más oscuro */
+    color: #F2A93B;
+}
+
+/* ==========================================
+   DISEÑO LOGIN TIPO "CARD / PÍLDORA"
+   ========================================== */
+
+.formulario {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 30px;
+    background: transparent;
+    font-family: Arial, sans-serif;
+}
+
+/* Título principal */
+.formulario h2 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: normal;
+}
+
+.formulario h2 strong {
+    font-weight: bold;
+}
+
+.formulario h2 .fino {
+    font-weight: 300;
+    color: #666;
+}
+
+/* Botones Sociales */
+.botones-sociales {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.boton-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 50px; /* Forma de píldora */
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.3s, border-color 0.3s;
+}
+
+.boton-social:hover {
+    background-color: #f8f9fa;
+    border-color: #007bff; /* Tono de tu paleta al pasar el mouse */
+}
+
+/* Acá vas a tener que ajustar el tamaño según los íconos reales que uses */
+.boton-social img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Separador con líneas usando Flexbox */
+.separador {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+    font-size: 14px;
+}
+
+.separador::before,
+.separador::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.separador span {
+    padding: 0 15px;
+}
+
+/* Grupos de Inputs */
+.form-grupo {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-grupo label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+/* Fila de la contraseña y el enlace */
+.label-con-enlace {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.label-con-enlace label {
+    margin-bottom: 0; 
+}
+
+.recuperar-password {
+    font-size: 13px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: underline;
+}
+
+/* Estilos de los inputs */
+.form-grupo input[type="email"],
+.input-con-icono input[type="password"],
+.input-con-icono input[type="text"]{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 15px;
+    font-size: 14px;
+    color: #333;
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px; /* Bordes ligeramente redondeados como en la foto */
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* El toque distintivo: Tus colores al hacer clic */
+.form-grupo input[type="email"]:focus,
+.input-con-icono input[type="password"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Input con ojito */
+.input-con-icono {
+    position: relative;
+}
+
+.ojo-mostrar {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #888;
+    font-size: 16px;
+}
+
+/* Checkbox */
+.form-recordar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.form-recordar input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.form-recordar label {
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+}
+
+/* Botón Principal (con tus degradados) */
+.boton-azul.pill {
+    width: 100%;
+    background: linear-gradient(135deg, #0056b3, #00b4db); 
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 50px; /* Píldora total */
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 25px;
+}
+
+.boton-azul.pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* Textos del final */
+.registrarse {
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.registrarse a {
+    color: #333;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.terminos-condiciones {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+}
